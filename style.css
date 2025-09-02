@@ -1,0 +1,577 @@
+/* External stylesheet extracted from index.html */
+
+/* Mobile Side Panel Navigation */
+.side-panel-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: 3000;
+  transition: opacity 0.3s;
+}
+.side-panel {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 78vw;
+  max-width: 320px;
+  background: #fff;
+  box-shadow: 2px 0 18px rgba(0, 0, 0, 0.13);
+  z-index: 4000;
+  padding: 40px 18px 18px;
+  transition: transform 0.3s;
+  transform: translateX(-100%);
+}
+.side-panel.open {
+  display: block;
+  transform: translateX(0);
+}
+.side-panel-overlay.open {
+  display: block;
+  opacity: 1;
+}
+.side-panel .side-nav-link {
+  display: block;
+  font-size: 1.2rem;
+  color: #333;
+  text-decoration: none;
+  margin: 18px 0;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.side-panel .side-nav-link:hover {
+  color: #c59d5f;
+}
+.side-panel .close-btn {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: #c59d5f;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  nav {
+    display: none;
+  }
+  .mobile-nav-btn {
+    display: block;
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 4100;
+    background: #fff;
+    border: 2px solid #c59d5f;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 1.5rem;
+    color: #c59d5f;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+  }
+}
+@media (min-width: 601px) {
+  .mobile-nav-btn,
+  .side-panel,
+  .side-panel-overlay {
+    display: none !important;
+  }
+  nav {
+    display: block;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fdfbf7;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive Design for Phone View */
+@media (max-width: 600px) {
+  nav {
+    padding: 10px 5px;
+    font-size: 1rem;
+    position: static;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+  }
+  nav a {
+    margin: 0 8px;
+    font-size: 1rem;
+  }
+  header {
+    padding: 80px 5vw 60px;
+  }
+  .logo-frame {
+    padding: 18px 10px;
+    border-radius: 18px;
+    border-width: 4px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18),
+      0 0 10px rgba(197, 157, 95, 0.25);
+  }
+  .logo-frame img {
+    max-width: 160px;
+  }
+  .brand-name {
+    font-size: 2rem;
+    margin-top: 15px;
+  }
+  .tagline {
+    font-size: 1.1rem;
+    margin-top: 10px;
+  }
+  .cta-buttons {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+  }
+  .cta-buttons a {
+    padding: 12px 0;
+    width: 90vw;
+    max-width: 320px;
+    margin: 0 auto;
+    font-size: 1rem;
+  }
+  section {
+    padding: 40px 5vw;
+  }
+  section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+  }
+  .about {
+    font-size: 1rem;
+    padding: 0 2vw;
+  }
+  .collection-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .collection-img {
+    height: 180px;
+  }
+  .usp {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .usp div {
+    padding: 18px 8px;
+  }
+  .contact {
+    font-size: 1rem;
+  }
+  footer {
+    padding: 18px 5px;
+    font-size: 0.95rem;
+  }
+  .whatsapp {
+    bottom: 12px;
+    right: 12px;
+  }
+  .whatsapp img {
+    width: 56px;
+    height: 56px;
+  }
+}
+
+/* Loader */
+#loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  flex-direction: column;
+  z-index: 2000;
+  transition: opacity 0.5s ease;
+}
+#loader img {
+  width: 200px;
+  animation: glow 1.8s infinite alternate;
+}
+#loader .fallback-logo {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  color: #c59d5f;
+  margin-top: 20px;
+  display: none;
+}
+@keyframes glow {
+  from {
+    filter: drop-shadow(0 0 5px #c59d5f);
+  }
+  to {
+    filter: drop-shadow(0 0 25px #c59d5f);
+  }
+}
+
+/* Navigation */
+nav {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+nav a {
+  margin: 0 20px;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #c59d5f;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s;
+}
+nav a:hover::after,
+nav a.active::after {
+  width: 100%;
+}
+nav a:hover,
+nav a.active {
+  color: #c59d5f;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 160px 20px 120px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #fef9f2, #fffdf7);
+}
+
+/* WhatsApp Floating Button (PNG, no extra background) */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  text-decoration: none;
+  display: block;
+  z-index: 2200;
+  transition: transform 0.3s;
+}
+.whatsapp img {
+  width: 64px;
+  height: 64px;
+  display: block;
+}
+
+/* Header particles */
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+      circle at 20% 30%,
+      rgba(197, 157, 95, 0.1),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 70% 70%,
+      rgba(197, 157, 95, 0.08),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(197, 157, 95, 0.05),
+      transparent 30%
+    );
+  z-index: 0;
+  pointer-events: none;
+  animation: moveParticles 20s linear infinite;
+}
+@keyframes moveParticles {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50px);
+  }
+}
+
+.logo-frame {
+  display: inline-block;
+  padding: 35px 40px;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #fff, #f9f6f1);
+  border: 8px solid #c59d5f;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25), 0 0 35px rgba(197, 157, 95, 0.45);
+  position: relative;
+  z-index: 1;
+  animation: floatLogo 4s ease-in-out infinite;
+}
+@keyframes floatLogo {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+.logo-frame img {
+  max-width: 320px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+.brand-name {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  background: linear-gradient(90deg, #c59d5f, #a88446);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+  margin-top: 25px;
+  text-shadow: 0 2px 10px rgba(197, 157, 95, 0.3);
+}
+
+.tagline {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-top: 20px;
+  color: #5c4637;
+  text-shadow: 0 2px 6px rgba(197, 157, 95, 0.25);
+  line-height: 1.4;
+}
+
+.cta-buttons {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.cta-buttons a {
+  font-weight: 600;
+  text-decoration: none;
+  padding: 18px 40px;
+  border-radius: 12px;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 20px rgba(197, 157, 95, 0.25);
+  font-size: 1.1rem;
+}
+.btn-primary {
+  background: linear-gradient(135deg, #c59d5f, #a88446);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  transition: all 0.4s ease;
+}
+.btn-primary:hover::after {
+  left: 0;
+}
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 28px rgba(197, 157, 95, 0.35);
+}
+.btn-secondary {
+  background: #fff;
+  color: #c59d5f;
+  border: 2px solid #c59d5f;
+}
+.btn-secondary:hover {
+  background: #c59d5f;
+  color: #fff;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 28px rgba(197, 157, 95, 0.35);
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Sections */
+section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+}
+section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 35px;
+  position: relative;
+  font-weight: 700;
+}
+section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #c59d5f;
+  margin: 10px auto 0;
+}
+
+.about {
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: auto;
+  color: #5c4637;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  margin-top: 50px;
+}
+.collection-item {
+  border-radius: 20px;
+  overflow: hidden;
+  background: #faf8f5;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.collection-item:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+}
+.collection-img {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+}
+.collection-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+.collection-img img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.15);
+}
+.collection-item h3 {
+  margin: 15px 0 10px;
+  color: #c59d5f;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+.collection-item p {
+  padding: 0 15px 20px;
+  font-size: 1rem;
+  color: #5c4637;
+}
+
+.usp {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 50px;
+  text-align: center;
+}
+.usp div {
+  padding: 35px 25px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.usp div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.15);
+}
+.usp h4 {
+  margin-bottom: 12px;
+  color: #c59d5f;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.usp p {
+  font-size: 1rem;
+  color: #5c4637;
+  line-height: 1.6;
+}
+
+.contact {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1.15rem;
+}
+.contact p {
+  margin: 10px 0;
+}
+.contact a {
+  color: #c59d5f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 30px 10px;
+  margin-top: 50px;
+}
+footer a {
+  color: #c59d5f;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Floating button hover */
+.whatsapp:hover {
+  transform: scale(1.15);
+}

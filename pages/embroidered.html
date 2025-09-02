@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Embroidered Suits | Rudra Creations</title>
+    <link rel="icon" type="image/png" href="../images/rudra_logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <style>
+      .hero {
+        text-align: center;
+        padding: 80px 20px 30px;
+      }
+      .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 2.2rem;
+        color: #5c4637;
+      }
+      .hero p {
+        margin-top: 10px;
+        color: #5c4637;
+      }
+      .back-link {
+        display: inline-block;
+        margin: 20px auto;
+        color: #c59d5f;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 24px;
+        padding: 20px;
+        max-width: 1100px;
+        margin: 0 auto 50px;
+      }
+      .card {
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+      }
+      .card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+      .card .body {
+        padding: 14px;
+      }
+      .card h3 {
+        color: #c59d5f;
+        margin-bottom: 6px;
+        font-size: 1.1rem;
+      }
+      .card p {
+        color: #5c4637;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <a
+        class="back-link"
+        href="../index.html"
+        onclick="if (window.history.length > 1) { history.back(); return false; }"
+        >← Back to Home</a
+      >
+      <h1>Embroidered Suits</h1>
+      <p>
+        Intricate handwork and precision stitching that elevate every piece into
+        an artwork.
+      </p>
+    </header>
+
+    <main>
+      <section class="grid">
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/600x400?text=Embroidered+Set+1"
+            alt="Embroidered Set 1"
+          />
+          <div class="body">
+            <h3>Zardosi Heritage</h3>
+            <p>
+              Traditional motifs with shimmering threads and timeless appeal for
+              festive wear.
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/600x400?text=Embroidered+Set+2"
+            alt="Embroidered Set 2"
+          />
+          <div class="body">
+            <h3>Threadwork Classics</h3>
+            <p>
+              Fine thread embroidery for a refined, understated look that sells
+              year-round.
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <img
+            src="https://via.placeholder.com/600x400?text=Embroidered+Set+3"
+            alt="Embroidered Set 3"
+          />
+          <div class="body">
+            <h3>Mirror & Sequin Line</h3>
+            <p>
+              Festive sparkle combined with durable stitching for practical
+              retail demands.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <a
+      href="https://wa.me/919876543210"
+      class="whatsapp"
+      target="_blank"
+      aria-label="Chat on WhatsApp"
+    >
+      <img src="../images/whatsapp.png" alt="WhatsApp" />
+    </a>
+  </body>
+</html>
